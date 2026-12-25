@@ -11,6 +11,7 @@
     "coordinatorBlueprint.test.js",
     "coursePack.test.js",
     "engine-plan.test.js",
+    "hashRoute.test.js",
     "history.test.js",
     "honesty.test.js",
     "local-only.test.js",
